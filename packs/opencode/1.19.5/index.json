@@ -1,0 +1,25 @@
+{
+  "pack": "opencode",
+  "version": "1.19.5",
+  "packSha256": "ca11405a4dca9b564d80e7610e6c54c03f3ad002cd56045bceefd3cef72132cd",
+  "packages": [
+    {
+      "name": "bun",
+      "version": "1.4.4",
+      "licence": "MIT (embeds LGPL-2 JavaScriptCore)",
+      "source": "https://github.com/oven-sh/bun/tree/bun-v1.4.4",
+      "commit": "38afee6c84fcf48c0edb2466aa4b27d287a59c30"
+    },
+    {
+      "name": "webkit (JavaScriptCore, WTF)",
+      "licence": "LGPL-2.0",
+      "source": "https://github.com/oven-sh/WebKit/tree/d6375c72affe0f70222cdcb45012b10f0bf3a9d5",
+      "commit": "d6375c72affe0f70222cdcb45012b10f0bf3a9d5",
+      "prebuilt": "https://github.com/oven-sh/WebKit/releases/tag/autobuild-d6375c72affe0f70222cdcb45012b10f0bf3a9d5",
+      "shippedFiles": [
+        "opencode"
+      ],
+      "mirror": "https://github.com/alarion-ai/WebKit/tree/alarion-opencode-1.19.5-bun-v1.4.4"
+    }
+  ]
+}
