@@ -1,0 +1,20 @@
+{
+  "name": "gdk-pixbuf",
+  "version": "2.44.8",
+  "build": "haad7461_4",
+  "licence": "LGPL-2.1-or-later",
+  "condaPackage": {
+    "url": "https://conda.anaconda.org/conda-forge/win-64/gdk-pixbuf-2.44.8-haad7461_4.conda",
+    "sha256": "c553f9858cb8817543dfc91a0075554dc18eb2f9220cfe6aec8f40ad6c1bc2b6"
+  },
+  "feedstock": "https://github.com/conda-forge/gdk-pixbuf-feedstock/tree/6852a5f72d38c9583625dcbe7037c20325016fe6",
+  "directory": "packages/gdk-pixbuf-2.44.8-haad7461_4",
+  "sources": [
+    {
+      "file": "source/gdk-pixbuf-2.44.8.tar.xz",
+      "upstreamUrl": "http://ftp.gnome.org/pub/gnome/sources/gdk-pixbuf/2.44/gdk-pixbuf-2.44.8.tar.xz",
+      "sha256": "919f529512961a12e81cd4b4b466a48c3933469e7f9a310c6513cd4fb252ba3c",
+      "patches": []
+    }
+  ]
+}
