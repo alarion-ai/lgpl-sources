@@ -1,0 +1,20 @@
+{
+  "channels": [
+    "https://conda.anaconda.org/conda-forge/"
+  ],
+  "extra": {
+    "flow_run_id": "azure_20261202.4.1",
+    "recipe-maintainers": [
+      "notestaff",
+      "pkgw",
+      "tschoonj",
+      "xhochy",
+      "jschueller"
+    ],
+    "remote_url": "https://github.com/conda-forge/gdk-pixbuf-feedstock",
+    "sha": "6852a5f72d38c9583625dcbe7037c20325016fe6"
+  },
+  "home": "https://developer.gnome.org/gdk-pixbuf/",
+  "license": "LGPL-2.1-or-later",
+  "summary": "GdkPixbuf is a library for image loading and manipulation."
+}
