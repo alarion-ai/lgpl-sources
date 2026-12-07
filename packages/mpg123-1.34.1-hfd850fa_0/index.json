@@ -1,0 +1,16 @@
+{
+  "arch": "arm64",
+  "build": "hfd850fa_0",
+  "build_number": 0,
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=22"
+  ],
+  "license": "LGPL-2.1-only",
+  "license_family": "LGPL",
+  "name": "mpg123",
+  "platform": "osx",
+  "subdir": "osx-arm64",
+  "timestamp": 1796389182609,
+  "version": "1.34.1"
+}

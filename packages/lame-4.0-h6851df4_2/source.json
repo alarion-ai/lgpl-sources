@@ -1,0 +1,26 @@
+{
+  "name": "lame",
+  "version": "4.0",
+  "build": "h6851df4_2",
+  "licence": "LGPL-2.0-only",
+  "condaPackage": {
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/lame-4.0-h6851df4_2.conda",
+    "sha256": "0dfc7976a67986f4d71fbe0f9174a9f1e6ad57117393329414528b10277373d2"
+  },
+  "feedstock": "https://github.com/conda-forge/lame-feedstock/tree/adbc0b2e82248fb36ee9a10dedf3f45b3cb9627f",
+  "directory": "packages/lame-4.0-h6851df4_2",
+  "sources": [
+    {
+      "file": "source/lame-4.0.tar.gz",
+      "upstreamUrl": "https://downloads.sourceforge.net/sourceforge/lame/lame-4.0.tar.gz",
+      "sha256": "3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb",
+      "patches": [
+        "fix_id3tag_ucs2_decls.patch",
+        "fix_id3tag_utf8_casts.patch",
+        "fix_id3v2tag_utf8_frontend.patch",
+        "fix_missing_locale_include.patch",
+        "fixup_windows_build.patch"
+      ]
+    }
+  ]
+}
