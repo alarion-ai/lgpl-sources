@@ -1,0 +1,74 @@
+# This file created by conda-build 26.9.1
+# meta.yaml template originally from:
+# D:\a\mpg123-feedstock\mpg123-feedstock\recipe, last modified Fri Dec  4 12:57:19 2026
+# ------------------------------------------------
+
+package:
+  name: mpg123
+  version: 1.34.1
+source:
+  url: https://downloads.sourceforge.net/project/mpg123/mpg123/1.34.1/mpg123-1.34.1.tar.bz2
+  sha256: e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad
+build:
+  number: '0'
+  run_exports:
+    - mpg123 >=1.34.1,<1.35.0a0
+  string: h07a87b9_0
+requirements:
+  build:
+    - bzip2 1.0.8 h0ad9c76_10
+    - ca-certificates 2026.11.20 h4c7d964_0
+    - cmake 4.5.1 hfcf3192_1
+    - icu 75.1 he0c23c2_0
+    - krb5 1.22.3 h88049bf_1
+    - libcurl 8.23.0 hbbc124c_1
+    - libexpat 2.11.0 h5461014_0
+    - liblzma 5.8.3 hfd05255_1
+    - libpsl 0.23.1 h68b289e_3
+    - libssh2 1.11.1 h734d217_2
+    - libuv 1.52.1 h6a83c73_1
+    - libzlib 1.3.2 h6590445_4
+    - ninja 1.13.2 h477610d_1
+    - openssl 3.6.5 hf411b9b_0
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 h17caf24_45
+    - vc14_runtime 14.52.37029 hfcedb63_45
+    - vcomp14 14.52.37029 h54d7a3b_45
+    - vs2015_runtime 14.52.37029 h17caf24_45
+    - vs2022_win-64 19.44.35207 h549d598_45
+    - vs_win-64 2022.14 h549d598_45
+    - vswhere 3.1.7 h40126e0_1
+    - yasm 1.3.0 h8ffe710_1003
+    - zstd 1.6.0 h49982e4_0
+  host:
+    - ucrt 10.0.26100.0 h57928b3_0
+    - vc 14.5 h17caf24_45
+    - vc14_runtime 14.52.37029 hfcedb63_45
+    - vcomp14 14.52.37029 h54d7a3b_45
+  run:
+    - ucrt >=10.0.20348.0
+    - vc >=14.3,<15
+    - vc14_runtime >=14.44.35211
+test:
+  commands:
+    - if not exist %PREFIX%\\Library\\bin\\libmpg123-0.dll exit 1
+    - if not exist %PREFIX%\\Library\\lib\\mpg123.lib exit 1
+    - if not exist %PREFIX%\\Library\\bin\\libout123-0.dll exit 1
+    - if not exist %PREFIX%\\Library\\lib\\out123.lib exit 1
+about:
+  home: https://www.mpg123.de/
+  license: LGPL-2.1-only
+  license_family: LGPL
+  license_file: COPYING
+  summary: mpg123 - fast console MPEG Audio Player and decoder library
+extra:
+  recipe-maintainers:
+    - bmcfee
+    - hbredin
+    - hmaarrfk
+    - thomasfillon
+  final: true
+  copy_test_source_files: true
+  flow_run_id: github_47339036284
+  remote_url: https://github.com/conda-forge/mpg123-feedstock
+  sha: 26ea381c0e3046880d8de949638ed0e6f9fe151a
