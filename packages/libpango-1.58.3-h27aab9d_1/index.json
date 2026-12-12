@@ -1,0 +1,21 @@
+{
+  "arch": "x86_64",
+  "build": "h27aab9d_1",
+  "build_number": 1,
+  "depends": [
+    "libharfbuzz >=15.2.0",
+    "libfreetype >=2.15.0",
+    "libfreetype6 >=2.15.0",
+    "fribidi >=1.0.18,<2.0a0",
+    "libglib >=2.90.2,<3.0a0",
+    "fontconfig >=2.18.4,<3.0a0",
+    "fonts-conda-ecosystem",
+    "cairo >=1.18.6,<2.0a0"
+  ],
+  "license": "LGPL-2.1-or-later",
+  "name": "libpango",
+  "platform": "win",
+  "subdir": "win-64",
+  "timestamp": 1797052640007,
+  "version": "1.58.3"
+}

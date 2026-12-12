@@ -1,0 +1,28 @@
+{
+  "name": "ffmpeg",
+  "version": "9.0.2",
+  "build": "lgpl_hd03e4a0_8",
+  "licence": "LGPL-2.1-or-later",
+  "condaPackage": {
+    "url": "https://conda.anaconda.org/conda-forge/win-64/ffmpeg-9.0.2-lgpl_hd03e4a0_8.conda",
+    "sha256": "cb187f561029ebf1237e9a9895da3fd51629a48aa9982e6998e0733743b76cd1"
+  },
+  "feedstock": "https://github.com/conda-forge/ffmpeg-feedstock/tree/78aa03cb80f4524d7b682e5fe88543098bbf9bdf",
+  "directory": "packages/ffmpeg-9.0.2-lgpl_hd03e4a0_8",
+  "sources": [
+    {
+      "file": "source/ffmpeg-9.0.2.tar.gz",
+      "upstreamUrl": "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.gz",
+      "sha256": "84960df915059e8754fef2cd7c9afeb614062b1b5458ec471eecee619ee04e98",
+      "patches": [
+        "patches/0001-Generate-pkgconfig-for-windows.patch",
+        "patches/0002-Revert-compat-Use-instead-of-for-rc.exe-options.patch",
+        "patches/0003-disable-gnu-windres.patch",
+        "patches/0004-Remove-private-requirements-to-help-downstream-compi.patch",
+        "patches/0005-Chromium-patches-for-qtwebengine.patch",
+        "patches/0006-Use-forward-lahs-on-windows.patch",
+        "patches/0007-avcodec-nvenc-fix-double-free-of-the-input-buffer.patch"
+      ]
+    }
+  ]
+}
