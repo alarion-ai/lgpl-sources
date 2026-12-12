@@ -1,0 +1,19 @@
+{
+  "arch": "arm64",
+  "build": "hdbc5398_1",
+  "build_number": 1,
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=22",
+    "libdovi >=3.4.0,<4.0a0",
+    "shaderc >=2026.5,<2026.6.0a0",
+    "lcms2 >=2.20,<3.0a0",
+    "libvulkan-loader >=1.4.363.0,<2.0a0"
+  ],
+  "license": "LGPL-2.1-or-later",
+  "name": "libplacebo",
+  "platform": "osx",
+  "subdir": "osx-arm64",
+  "timestamp": 1796507836749,
+  "version": "7.387.0"
+}

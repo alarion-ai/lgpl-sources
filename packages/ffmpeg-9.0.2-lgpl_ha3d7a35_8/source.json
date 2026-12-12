@@ -1,0 +1,27 @@
+{
+  "name": "ffmpeg",
+  "version": "9.0.2",
+  "build": "lgpl_ha3d7a35_8",
+  "licence": "LGPL-2.1-or-later",
+  "condaPackage": {
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/ffmpeg-9.0.2-lgpl_ha3d7a35_8.conda",
+    "sha256": "64cf9043fc6df1a5ae8d5db268a1d03022d0505ed036a5c1947272f4b1d1522b"
+  },
+  "feedstock": "https://github.com/conda-forge/ffmpeg-feedstock/tree/78aa03cb80f4524d7b682e5fe88543098bbf9bdf",
+  "directory": "packages/ffmpeg-9.0.2-lgpl_ha3d7a35_8",
+  "sources": [
+    {
+      "file": "source/ffmpeg-9.0.2.tar.gz",
+      "upstreamUrl": "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.gz",
+      "sha256": "84960df915059e8754fef2cd7c9afeb614062b1b5458ec471eecee619ee04e98",
+      "patches": [
+        "patches/0002-Revert-compat-Use-instead-of-for-rc.exe-options.patch",
+        "patches/0003-disable-gnu-windres.patch",
+        "patches/0004-Remove-private-requirements-to-help-downstream-compi.patch",
+        "patches/0005-Chromium-patches-for-qtwebengine.patch",
+        "patches/0006-Use-forward-lahs-on-windows.patch",
+        "patches/0007-avcodec-nvenc-fix-double-free-of-the-input-buffer.patch"
+      ]
+    }
+  ]
+}
