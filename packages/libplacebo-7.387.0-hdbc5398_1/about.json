@@ -1,0 +1,19 @@
+{
+  "channels": [
+    "https://conda.anaconda.org/conda-forge/"
+  ],
+  "description": "Libplacebo is, in a nutshell, the core rendering algorithms and ideas of\nmpv rewritten as an independent library. It provides robust and efficient\nGPU rendering for a variety of multimedia applications.",
+  "dev_url": "https://code.videolan.org/videolan/libplacebo",
+  "extra": {
+    "flow_run_id": "azure_20261205.3.1",
+    "recipe-maintainers": [
+      "ndeybach",
+      "Tobias-Fischer"
+    ],
+    "remote_url": "https://github.com/conda-forge/libplacebo-feedstock",
+    "sha": "2402713cad40f43e222fa1b7d44dfcebf2d7f224"
+  },
+  "home": "https://code.videolan.org/videolan/libplacebo",
+  "license": "LGPL-2.1-or-later",
+  "summary": "Core rendering algorithms and ideas from mpv as an independent library"
+}

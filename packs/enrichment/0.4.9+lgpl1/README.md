@@ -1,0 +1,30 @@
+# enrichment 0.4.9+lgpl1: LGPL corresponding source
+
+The Alarion `enrichment` pack, version `0.4.9+lgpl1` (sha256 `d0481355a07f271ebb58b4ed533053920ed25e4215786b1e7d2c6db8c6c37a17`), ships the
+LGPL-licensed components below as unmodified conda-forge binaries. For each one this repository
+holds the exact upstream source archive the conda-forge build used and the full conda-forge
+recipe for that build (build scripts, patches, variant configuration), under the directory listed.
+Alarion did not modify these components. To rebuild one, run its recipe with conda-forge's
+tooling, or apply its patches to the source and follow its `build.sh`.
+
+| Component | Version | conda-forge build | Licence declared by conda-forge | Source and recipe |
+|---|---|---|---|---|
+| cairo | 1.18.6 | `h659d059_3` | LGPL-2.1-only OR MPL-1.1 | [`packages/cairo-1.18.6-h659d059_3`](../../../packages/cairo-1.18.6-h659d059_3) |
+| ffmpeg | 9.0.2 | `lgpl_ha3d7a35_8` | LGPL-2.1-or-later | [`packages/ffmpeg-9.0.2-lgpl_ha3d7a35_8`](../../../packages/ffmpeg-9.0.2-lgpl_ha3d7a35_8) |
+| fribidi | 1.0.18 | `hb001647_0` | LGPL-2.1-or-later | [`packages/fribidi-1.0.18-hb001647_0`](../../../packages/fribidi-1.0.18-hb001647_0) |
+| gdk-pixbuf | 2.44.8 | `hb301ebb_4` | LGPL-2.1-or-later | [`packages/gdk-pixbuf-2.44.8-hb301ebb_4`](../../../packages/gdk-pixbuf-2.44.8-hb301ebb_4) |
+| graphite2 | 1.3.15 | `h784d473_1` | LGPL-2.0-or-later | [`packages/graphite2-1.3.15-h784d473_1`](../../../packages/graphite2-1.3.15-h784d473_1) |
+| lame | 4.0 | `h6851df4_2` | LGPL-2.0-only | [`packages/lame-4.0-h6851df4_2`](../../../packages/lame-4.0-h6851df4_2) |
+| libglib | 2.90.2 | `h082bad5_0` | LGPL-2.1-or-later | [`packages/libglib-2.90.2-h082bad5_0`](../../../packages/libglib-2.90.2-h082bad5_0) |
+| libiconv | 1.18 | `he4c29f2_3` | LGPL-2.1-only | [`packages/libiconv-1.18-he4c29f2_3`](../../../packages/libiconv-1.18-he4c29f2_3) |
+| libintl | 1.0 | `hae62183_1` | LGPL-2.1-or-later | [`packages/libintl-1.0-hae62183_1`](../../../packages/libintl-1.0-hae62183_1) |
+| libpango | 1.58.3 | `h81d24f2_1` | LGPL-2.1-or-later | [`packages/libpango-1.58.3-h81d24f2_1`](../../../packages/libpango-1.58.3-h81d24f2_1) |
+| libplacebo | 7.387.0 | `hdbc5398_1` | LGPL-2.1-or-later | [`packages/libplacebo-7.387.0-hdbc5398_1`](../../../packages/libplacebo-7.387.0-hdbc5398_1) |
+| librsvg | 2.62.4 | `hc8ac265_0` | LGPL-2.1-or-later | [`packages/librsvg-2.62.4-hc8ac265_0`](../../../packages/librsvg-2.62.4-hc8ac265_0) |
+| mpg123 | 1.34.1 | `hfd850fa_0` | LGPL-2.1-only | [`packages/mpg123-1.34.1-hfd850fa_0`](../../../packages/mpg123-1.34.1-hfd850fa_0) |
+
+The FFmpeg libraries are built `--disable-gpl --enable-version3` and report "LGPL version 3
+or later" in their own binaries (`ffmpeg -L`); that, not conda-forge's metadata, is their licence.
+
+The binaries each component contributes to the pack, and the conda-forge feedstock commit
+each was built from, are listed in `index.json`.

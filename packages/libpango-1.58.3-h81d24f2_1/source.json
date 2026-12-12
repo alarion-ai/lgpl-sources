@@ -1,0 +1,20 @@
+{
+  "name": "libpango",
+  "version": "1.58.3",
+  "build": "h81d24f2_1",
+  "licence": "LGPL-2.1-or-later",
+  "condaPackage": {
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libpango-1.58.3-h81d24f2_1.conda",
+    "sha256": "af6c429c7aaba35ce402be5b01dcfe21059908e7d40985c1d751c300c7430f64"
+  },
+  "feedstock": "https://github.com/conda-forge/pango-feedstock/tree/4d62b583dc916f372974891e803a139a5647ca1a",
+  "directory": "packages/libpango-1.58.3-h81d24f2_1",
+  "sources": [
+    {
+      "file": "source/pango-1.58.3.tar.xz",
+      "upstreamUrl": "https://download.gnome.org/sources/pango/1.58/pango-1.58.3.tar.xz",
+      "sha256": "bab2411e28bfa926997be9846761ca67f6eb333f57d3bd6ef27fc576f9a38aac",
+      "patches": []
+    }
+  ]
+}
