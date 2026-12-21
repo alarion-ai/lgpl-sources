@@ -1,0 +1,25 @@
+{
+  "name": "libglib",
+  "version": "2.90.3",
+  "build": "h7c262e9_0",
+  "licence": "LGPL-2.1-or-later",
+  "condaPackage": {
+    "url": "https://conda.anaconda.org/conda-forge/win-64/libglib-2.90.3-h7c262e9_0.conda",
+    "sha256": "d56b35a83ff380de20073228c970ef8564540b4dcfdb67af3c561d0b557d155f"
+  },
+  "feedstock": "https://github.com/conda-forge/glib-feedstock/tree/b6a7d336348f46ea6a28584bf913de533ec96d05",
+  "directory": "packages/libglib-2.90.3-h7c262e9_0",
+  "sources": [
+    {
+      "file": "source/glib-2.90.3.tar.xz",
+      "upstreamUrl": "https://download.gnome.org/sources/glib/2.90/glib-2.90.3.tar.xz",
+      "sha256": "03210c169b2e5f122fd7e12070c7423f4fbf9139cecdeb9c6a11ef4d46773574",
+      "patches": [
+        "patches/0001-Remove-hard-coded-paths.patch",
+        "patches/0002-crossplatform-test-tweaks.patch",
+        "patches/0004-Manually-link-with-libiconv-whenever-we-use-libintl..patch",
+        "patches/0005-Increase-some-test-timeouts.patch"
+      ]
+    }
+  ]
+}
