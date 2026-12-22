@@ -1,0 +1,20 @@
+{
+  "name": "libplacebo",
+  "version": "7.387.0",
+  "build": "hdbc5398_2",
+  "licence": "LGPL-2.1-or-later",
+  "condaPackage": {
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libplacebo-7.387.0-hdbc5398_2.conda",
+    "sha256": "8bfcad6000a967f3885e188ff01a909d7283c19e71797aeaf2b9804b8e89a54c"
+  },
+  "feedstock": "https://github.com/conda-forge/libplacebo-feedstock/tree/65fadbe2bb9748156ef7658970f596d1fe0fd151",
+  "directory": "packages/libplacebo-7.387.0-hdbc5398_2",
+  "sources": [
+    {
+      "file": "source/v7.387.0.tar.gz",
+      "upstreamUrl": "https://github.com/haasn/libplacebo/archive/refs/tags/v7.387.0.tar.gz",
+      "sha256": "f9e62d3774a9c4cfd198ec3abaa88294aaade2e31c04d5ab02bcf4abc98b1df5",
+      "patches": []
+    }
+  ]
+}
