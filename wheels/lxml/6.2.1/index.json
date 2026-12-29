@@ -1,0 +1,113 @@
+{
+  "wheel": "lxml",
+  "version": "6.2.1",
+  "tag": "wheel-lxml-6.2.1",
+  "files": [
+    {
+      "file": "source/lxml-6.2.1-git.tar.gz",
+      "url": "https://github.com/lxml/lxml/archive/a5004e9b37769ef8d57671de3743f87ef8a5d59c.tar.gz",
+      "commit": "a5004e9b37769ef8d57671de3743f87ef8a5d59c",
+      "sha256": "8f5bd47bd0121b19ee3d38b73f1fedc0c9cc56f32ec23bbf851f6303364e206f",
+      "licence": "BSD-3-Clause (some files differ, see LICENSES.txt inside)",
+      "platform": "macOS universal2 (arm64 and x86_64) and Windows x64",
+      "what": "lxml source at tag lxml-6.2.1, with its build scripts and the libxml2 and libxslt patches the Mac build applies (the PyPI sdist lacks build files)",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 1016190
+    },
+    {
+      "file": "source/libiconv-1.18.tar.gz",
+      "url": "https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.18.tar.gz",
+      "sha256": "3b08f5f4f9b4eb82f151a7040bfd6fe6c6fb922efe4b1659c66ea933276965e8",
+      "licence": "LGPL-2.1-or-later (the library; the iconv program in the archive is GPL)",
+      "platform": "macOS universal2 (arm64 and x86_64)",
+      "what": "libiconv 1.18, linked into the Mac wheel",
+      "checksumFrom": "lxml's own pin (ARCHIVE_HASHES in buildlibxml.py at lxml-6.2.1)",
+      "size": 5822590
+    },
+    {
+      "file": "source/libxml2-2.14.6.tar.xz",
+      "url": "https://download.gnome.org/sources/libxml2/2.14/libxml2-2.14.6.tar.xz",
+      "sha256": "7ce458a0affeb83f0b55f1f4f9e0e55735dbfc1a9de124ee86fb4a66b597203a",
+      "licence": "MIT",
+      "platform": "macOS universal2 (arm64 and x86_64)",
+      "what": "libxml2 2.14.6, linked into the Mac wheel",
+      "checksumFrom": "GNOME libxml2-2.14.6.sha256sum and lxml's own pin (ARCHIVE_HASHES in buildlibxml.py at lxml-6.2.1)",
+      "size": 2327580
+    },
+    {
+      "file": "source/libxslt-1.1.43.tar.xz",
+      "url": "https://download.gnome.org/sources/libxslt/1.1/libxslt-1.1.43.tar.xz",
+      "sha256": "5a3d6b383ca5afc235b171118e90f5ff6aa27e9fea3303065231a6d403f0183a",
+      "licence": "MIT",
+      "platform": "macOS universal2 (arm64 and x86_64)",
+      "what": "libxslt and libexslt 1.1.43, linked into the Mac wheel",
+      "checksumFrom": "GNOME libxslt-1.1.43.sha256sum and lxml's own pin (ARCHIVE_HASHES in buildlibxml.py at lxml-6.2.1)",
+      "size": 1518364
+    },
+    {
+      "file": "source/zlib-1.4.tar.gz",
+      "url": "https://zlib.net/fossils/zlib-1.4.tar.gz",
+      "sha256": "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584",
+      "licence": "Zlib",
+      "platform": "macOS universal2 (arm64 and x86_64)",
+      "what": "zlib 1.4, linked into the Mac wheel",
+      "checksumFrom": "lxml's own pin (ARCHIVE_HASHES in buildlibxml.py at lxml-6.2.1)",
+      "size": 1507140
+    },
+    {
+      "file": "source/libxml2-win-binaries-2026.11.23.tar.gz",
+      "url": "https://github.com/lxml/libxml2-win-binaries/archive/09829d8af2e63fff6891c7b9e1627fa53cb921b7.tar.gz",
+      "commit": "09829d8af2e63fff6891c7b9e1627fa53cb921b7",
+      "sha256": "82fe2fc6cce8dce19047bd18734eac75dbf5fcd9aca05021777225e721668f27",
+      "licence": "BSD-3-Clause",
+      "platform": "Windows x64",
+      "what": "lxml/libxml2-win-binaries release 2026.11.23: the build script and the libiconv patch of the Windows libraries",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 6446
+    },
+    {
+      "file": "source/winlibs-libiconv-1.19-1.tar.gz",
+      "url": "https://github.com/winlibs/libiconv/archive/accac417318a3eef7402685a268cab8037e62ba1.tar.gz",
+      "commit": "accac417318a3eef7402685a268cab8037e62ba1",
+      "sha256": "431cc47e65488b929bdeb3688b773209eeb9dfd39584b4eb21fb39172398b839",
+      "licence": "LGPL-2.1-or-later (the library; the iconv program in the archive is GPL)",
+      "platform": "Windows x64",
+      "what": "libiconv 1.19 as packaged by winlibs (tag libiconv-1.19-1), linked into the Windows wheel",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 5812337
+    },
+    {
+      "file": "source/winlibs-libxml2-2.11.9.tar.gz",
+      "url": "https://github.com/winlibs/libxml2/archive/c8797dc3b7964fabdb94d0b3176afb461afbd40b.tar.gz",
+      "commit": "c8797dc3b7964fabdb94d0b3176afb461afbd40b",
+      "sha256": "e89cc6a0ce83cc94f247f5106f76fde8812dbef47142884b6b290f77b97274b6",
+      "licence": "MIT",
+      "platform": "Windows x64",
+      "what": "libxml2 2.11.9 with winlibs security fixes, linked into the Windows wheel",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 4232657
+    },
+    {
+      "file": "source/winlibs-libxslt-1.1.45.tar.gz",
+      "url": "https://github.com/winlibs/libxslt/archive/c0076eaa6e0d1f99e01107e8db225a308eb1e543.tar.gz",
+      "commit": "c0076eaa6e0d1f99e01107e8db225a308eb1e543",
+      "sha256": "d687aaf48527e042d942dccbc74fbcd150588522305e63d3e91785d9b6590677",
+      "licence": "MIT",
+      "platform": "Windows x64",
+      "what": "libxslt and libexslt 1.1.45 from winlibs, linked into the Windows wheel",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 2705214
+    },
+    {
+      "file": "source/winlibs-zlib-1.4.tar.gz",
+      "url": "https://github.com/winlibs/zlib/archive/cf7eb981cf4fce56a88608c68fd3f255a2c452c9.tar.gz",
+      "commit": "cf7eb981cf4fce56a88608c68fd3f255a2c452c9",
+      "sha256": "b8ea45d68986dcffe144024e27d19de2f00629ca17be46f059c6b741d3535d81",
+      "licence": "Zlib",
+      "platform": "Windows x64",
+      "what": "zlib 1.4 from winlibs, linked into the Windows wheel",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 1565271
+    }
+  ]
+}
