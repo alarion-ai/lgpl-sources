@@ -1,0 +1,28 @@
+{
+  "wheel": "shapely",
+  "version": "2.1.2",
+  "tag": "wheel-shapely-2.1.2",
+  "files": [
+    {
+      "file": "source/geos-3.13.1.tar.bz2",
+      "url": "https://download.osgeo.org/geos/geos-3.13.1.tar.bz2",
+      "sha256": "df2c50503295f325e7c8d7b783aca8ba4773919cde984193850cf9e361dfd28c",
+      "licence": "LGPL-2.1",
+      "platform": "macOS arm64 and Windows x64",
+      "what": "GEOS 3.13.1, the source the wheel build downloads and compiles without patches",
+      "checksumFrom": "conda-forge geos-feedstock recipe for 3.13.1 (OSGeo publishes no checksum file)",
+      "size": 6839955
+    },
+    {
+      "file": "source/shapely-2.1.2-git.tar.gz",
+      "url": "https://github.com/shapely/shapely/archive/5fb639d1056888d135fe56bfaf750c9648addeec.tar.gz",
+      "commit": "5fb639d1056888d135fe56bfaf750c9648addeec",
+      "sha256": "163cc73cb54e0b188520d34f568abc35752340ab21c6feeffc454344ff58e432",
+      "licence": "BSD-3-Clause",
+      "platform": "macOS arm64 and Windows x64",
+      "what": "shapely source at tag 2.1.2, with the scripts that build GEOS into the wheels (ci/install_geos.sh and .cmd, .github/workflows/release.yml)",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 371967
+    }
+  ]
+}

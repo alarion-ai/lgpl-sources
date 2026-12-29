@@ -1,0 +1,169 @@
+{
+  "wheel": "scipy",
+  "version": "1.18.0",
+  "tag": "wheel-scipy-1.18.0",
+  "files": [
+    {
+      "file": "source/gcc-13.4.0.tar.xz",
+      "url": "https://ftp.gnu.org/gnu/gcc/gcc-13.4.0/gcc-13.4.0.tar.xz",
+      "sha256": "9c4ce6dbb040568fdc545588ac03c5cbc95a8dbf0c7aa490170843afb59ca8f5",
+      "licence": "LGPL-2.1-or-later (the libquadmath/ folder; other parts of GCC carry their own licences)",
+      "platform": "macOS arm64",
+      "what": "GCC 13.4.0, which contains libquadmath",
+      "checksumFrom": "gcc.gnu.org releases/gcc-13.4.0/sha512.sum and the sha256 in the Homebrew gcc@13 formula",
+      "size": 88530720
+    },
+    {
+      "file": "source/homebrew-gcc-13.4.0.diff",
+      "url": "https://raw.githubusercontent.com/Homebrew/homebrew-core/1cf441a0/Patches/gcc/gcc-13.4.0.diff",
+      "sha256": "60b22ae7f5f78b41e12c51d8c6e99ba933a7e124454fe8cdbff7200505167949",
+      "licence": "GPL-3.0-or-later (a patch to GCC)",
+      "platform": "macOS arm64",
+      "what": "the patch Homebrew applies to GCC 13.4.0 before building it (Apple Silicon support)",
+      "checksumFrom": "the sha256 in the Homebrew gcc@13 formula",
+      "size": 590233
+    },
+    {
+      "file": "source/homebrew-gcc@13.rb",
+      "url": "https://raw.githubusercontent.com/Homebrew/homebrew-core/36f6d3a30a5f2d3c653bf90ca77425cfbbbfaadd/Formula/g/gcc@13.rb",
+      "sha256": "9d55a1c94e59d0d66bcfba5e93e19122ba740cfde6dc3a8aa69a637487b522c3",
+      "licence": "BSD-2-Clause",
+      "platform": "macOS arm64",
+      "what": "the Homebrew formula (build recipe) of the bottle that holds the exact libquadmath the Mac wheel ships",
+      "checksumFrom": "recorded by us from that homebrew-core commit",
+      "size": 9777
+    },
+    {
+      "file": "source/gcc-15.2.0.tar.xz",
+      "url": "https://ftp.gnu.org/gnu/gcc/gcc-15.2.0/gcc-15.2.0.tar.xz",
+      "sha256": "438fd996826b0c82485a29da03a72d71d6e3541a83ec702df4271f6fe025d24e",
+      "licence": "LGPL-2.1-or-later (the libquadmath/ folder; other parts of GCC carry their own licences)",
+      "platform": "Windows x64",
+      "what": "GCC 15.2.0, which contains the libquadmath linked into the Windows wheel",
+      "checksumFrom": "recorded by us; the same download matched gcc.gnu.org releases/gcc-15.2.0/sha512.sum",
+      "size": 101056276,
+      "parts": [
+        {
+          "file": "source/gcc-15.2.0.tar.xz.part-1",
+          "size": 94371840,
+          "sha256": "a70db8977462f773703aa876dc26e64de0a59c14e0b21de322af2db6c8a9f25d"
+        },
+        {
+          "file": "source/gcc-15.2.0.tar.xz.part-2",
+          "size": 6684436,
+          "sha256": "a4a86ef06fe633ce21afd59fe29ac39d6b93621ef9a3aaf79a86a4422537be64"
+        }
+      ]
+    },
+    {
+      "file": "source/mingw-builds-recipe.tar.gz",
+      "url": "https://github.com/niXman/mingw-builds/archive/b1b3c822d3d8c83cba222f98b078d1921584b731.tar.gz",
+      "commit": "b1b3c822d3d8c83cba222f98b078d1921584b731",
+      "sha256": "816068677ff790fd97dc014243247508445b93ab09cf4f7ce6973bbcc4339202",
+      "licence": "BSD-3-Clause (the patches carry the licence of what they patch)",
+      "platform": "Windows x64",
+      "what": "MinGW-Builds: the build scripts and the GCC patches (patches/gcc/) of the compiler distribution that built the Windows wheel",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 628134
+    },
+    {
+      "file": "source/scipy-1.18.0-git.tar.gz",
+      "url": "https://github.com/scipy/scipy/archive/54ef5423f2e4376230ec3bfda6912a07a50958e3.tar.gz",
+      "commit": "54ef5423f2e4376230ec3bfda6912a07a50958e3",
+      "sha256": "627d28a7636fff59032f67917e4b51b8c7a2ad3289737ef567226ef4e9bb8e4f",
+      "licence": "BSD-3-Clause",
+      "platform": "Windows x64",
+      "what": "SciPy source at tag v1.18.0, with scipy/odr",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 24939687
+    },
+    {
+      "file": "source/scipy-release.tar.gz",
+      "url": "https://github.com/scipy/scipy-release/archive/b686f516cb0e0fbf573372af3c7b82eef25e27c0.tar.gz",
+      "commit": "b686f516cb0e0fbf573372af3c7b82eef25e27c0",
+      "sha256": "1ca256ca3667405704611d1578b4fe484d9f9c202950fb4975960e5277b16b24",
+      "licence": "BSD-3-Clause",
+      "platform": "macOS arm64 and Windows x64",
+      "what": "the workflow that built the SciPy 1.18.0 wheels on PyPI",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 54729
+    },
+    {
+      "file": "source/scipy-submodule-array-api-compat.tar.gz",
+      "url": "https://github.com/data-apis/array-api-compat/archive/145bd7d3f41d0cf98f0a7f35ba7e255874dec948.tar.gz",
+      "commit": "145bd7d3f41d0cf98f0a7f35ba7e255874dec948",
+      "sha256": "8fd06de6f965005cf8a3b275ce07b3a424a6a783ea79b7315ee7226fb3cb2fdf",
+      "licence": "MIT",
+      "platform": "Windows x64",
+      "what": "SciPy 1.18.0 submodule subprojects/array_api_compat/array_api_compat, which its build requires",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 94910
+    },
+    {
+      "file": "source/scipy-submodule-array-api-extra.tar.gz",
+      "url": "https://github.com/data-apis/array-api-extra/archive/02afc63f8133caad1bf8991eefffb1f8d13ca700.tar.gz",
+      "commit": "02afc63f8133caad1bf8991eefffb1f8d13ca700",
+      "sha256": "fecd0af4f2c0bdc8d0ea63f883187bc993a0cbb4135dbd8e2cc64615024bcec7",
+      "licence": "MIT",
+      "platform": "Windows x64",
+      "what": "SciPy 1.18.0 submodule subprojects/array_api_extra, which its build requires",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 85434
+    },
+    {
+      "file": "source/scipy-submodule-boost-math.tar.gz",
+      "url": "https://github.com/boostorg/math/archive/c114cf4a6ae958ce87ed6db4d55c1db4ec0a9c74.tar.gz",
+      "commit": "c114cf4a6ae958ce87ed6db4d55c1db4ec0a9c74",
+      "sha256": "807688f4197e00112fb8f3ba2223eb71de6a427f528b985f5ffe1f284b83f304",
+      "licence": "BSL-1.0",
+      "platform": "Windows x64",
+      "what": "SciPy 1.18.0 submodule subprojects/boost_math/math, which its build requires",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 30650617
+    },
+    {
+      "file": "source/scipy-submodule-cobyqa.tar.gz",
+      "url": "https://github.com/cobyqa/cobyqa/archive/69b7177b9febb9178a5f7a9d61200407f1f77d25.tar.gz",
+      "commit": "69b7177b9febb9178a5f7a9d61200407f1f77d25",
+      "sha256": "d2e5bf006bbfe670387645dae3264b588ea3f30edfff6bee4d315aa12364a463",
+      "licence": "BSD-3-Clause",
+      "platform": "Windows x64",
+      "what": "SciPy 1.18.0 submodule subprojects/cobyqa, which its build requires",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 83805
+    },
+    {
+      "file": "source/scipy-submodule-highs.tar.gz",
+      "url": "https://github.com/scipy/HiGHs/archive/4f96ee8f40b2d3a46e00d6137d5eb31044680776.tar.gz",
+      "commit": "4f96ee8f40b2d3a46e00d6137d5eb31044680776",
+      "sha256": "562e3bfc1932d3280e2334e44a818cecf5b1ef8c8d11ef80e75f260b60ad633e",
+      "licence": "MIT",
+      "platform": "Windows x64",
+      "what": "SciPy 1.18.0 submodule subprojects/highs, which its build requires",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 2636149
+    },
+    {
+      "file": "source/scipy-submodule-unuran.tar.gz",
+      "url": "https://github.com/scipy/unuran/archive/7e2344e93eb688acc430393c12228419fa130b9b.tar.gz",
+      "commit": "7e2344e93eb688acc430393c12228419fa130b9b",
+      "sha256": "af5395b88018c8a29c0ec6e4b576129a6209e8581334052e8f1192949a477a38",
+      "licence": "BSD-3-Clause",
+      "platform": "Windows x64",
+      "what": "SciPy 1.18.0 submodule subprojects/unuran, which its build requires",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 827635
+    },
+    {
+      "file": "source/scipy-submodule-xsf.tar.gz",
+      "url": "https://github.com/scipy/xsf/archive/f7b85f505a94fd398024478d2e747b01dd2d7a6d.tar.gz",
+      "commit": "f7b85f505a94fd398024478d2e747b01dd2d7a6d",
+      "sha256": "7349fbd781be41fd750220cf6696bc0dc20fc3310d85a5a16a7f04674c58d0ff",
+      "licence": "BSD-3-Clause",
+      "platform": "Windows x64",
+      "what": "SciPy 1.18.0 submodule subprojects/xsf, which its build requires",
+      "checksumFrom": "recorded by us from the GitHub archive of that commit; upstream publishes no checksum",
+      "size": 503103
+    }
+  ]
+}
